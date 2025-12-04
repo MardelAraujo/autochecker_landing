@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1764712749665,
+      "tag": "0000_wide_blazing_skull",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1764713196155,
+      "tag": "0001_first_warbound",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1764713290509,
+      "tag": "0002_opposite_lethal_legion",
+      "breakpoints": true
+    }
+  ]
+}
